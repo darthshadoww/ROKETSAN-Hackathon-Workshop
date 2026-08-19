@@ -1,0 +1,11 @@
+langchain
+langchain-google-genai
+python-dotenv
+#rag
+langchain-community
+langchain-text-splitters
+faiss-cpu
+python-dotenv
+
+#ai_agent
+langgraph
